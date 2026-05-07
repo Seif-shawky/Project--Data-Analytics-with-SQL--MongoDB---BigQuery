@@ -1,0 +1,13 @@
+user_id,email,created_at
+1,alice@example.com,2022-01-15
+2,bob@example.com,2023-03-02
+3,carla@example.com,2021-07-20
+4,dan@example.com,2024-02-01
+5,eva@example.com,2020-11-11
+6,finn@example.com,2023-10-05
+7,gina@example.com,2019-05-30
+8,hugo@example.com,2024-08-14
+9,iris@example.com,2022-06-09
+10,jake@example.com,2021-12-25
+11,kate@example.com,2020-02-19
+12,liam@example.com,2023-05-17

@@ -1,0 +1,12 @@
+{"review_id":"r1","user_id":1,"product_id":101,"rating":4.5,"review_text":"Solid build, fast setup, and the battery lasted longer than expected.","created_at":"2023-01-20"}
+{"review_id":"r2","user_id":2,"product_id":103,"rating":3.8,"review_text":"Nice design for a small kitchen, but the finish scratches easily.","created_at":"2023-03-20"}
+{"review_id":"r3","user_id":3,"product_id":106,"rating":4.9,"review_text":"Engaging writing and clear examples made it easy to follow.","created_at":"2022-09-15"}
+{"review_id":"r4","user_id":4,"product_id":104,"rating":2.7,"review_text":"Color matched the photos but the scent was too strong.","created_at":"2024-02-20"}
+{"review_id":"r5","user_id":5,"product_id":105,"rating":4.1,"review_text":"Sturdy and comfortable, helped me finish a long training block.","created_at":"2021-01-28"}
+{"review_id":"r6","user_id":6,"product_id":101,"rating":4.2,"review_text":"Good performance for the price with only minor setup issues.","created_at":"2023-11-10"}
+{"review_id":"r7","user_id":7,"product_id":107,"rating":3.5,"review_text":"Looks great in the living room and was easy to assemble.","created_at":"2020-06-25"}
+{"review_id":"r8","user_id":8,"product_id":108,"rating":4.0,"review_text":"Gentle on sensitive skin and absorbs quickly.","created_at":"2024-09-05"}
+{"review_id":"r9","user_id":9,"product_id":102,"rating":4.7,"review_text":"Excellent picture quality and smooth streaming for movies.","created_at":"2022-07-30"}
+{"review_id":"r10","user_id":10,"product_id":110,"rating":3.9,"review_text":"A fun read with a few slow chapters.","created_at":"2022-01-12"}
+{"review_id":"r11","user_id":11,"product_id":103,"rating":3.6,"review_text":"Functional and compact but the lid does not seal well.","created_at":"2020-03-18"}
+{"review_id":"r12","user_id":12,"product_id":109,"rating":4.3,"review_text":"Comfortable fit and decent traction on wet trails.","created_at":"2023-06-15"}
